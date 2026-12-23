@@ -94,6 +94,8 @@
     radial-gradient(circle at 86% 82%,rgba(255,255,255,.20) 0 34px,transparent 35px),
     radial-gradient(rgba(255,255,255,.16) 1.6px,transparent 1.7px);
     background-size:auto,auto,22px 22px}
+  .thumb img.pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .thumb .badges,.thumb .trank{z-index:2}
   .thumb svg{width:64px;height:64px;position:relative;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25))}
   .thumb .tcat{position:relative;font-weight:700;font-size:13px;text-shadow:0 1px 3px rgba(0,0,0,.3)}
   .thumb .trank{position:absolute;right:8px;bottom:6px;font-size:11px;font-weight:700;background:rgba(0,0,0,.32);padding:1px 7px;border-radius:99px}
@@ -154,7 +156,9 @@
     .toolbar label{flex:1 1 46%}
     .toolbar select{flex:1;min-width:0}
     footer .cols{grid-template-columns:1fr}
-    .thumb svg{width:52px;height:52px}
+    .thumb img.pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .thumb .badges,.thumb .trank{z-index:2}
+  .thumb svg{width:52px;height:52px}
   }
   @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .card{transition:none} }
 </style>
@@ -300,6 +304,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 99630,
   "shopee_url": "https://shopee.vn/product/496552804/51669364071",
+  "image_url": "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mv287d2rjwue2d",
   "affiliate_url": "https://s.shopee.vn/2qX80zTNDT"
  },
  {
@@ -314,6 +319,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 153300,
   "shopee_url": "https://shopee.vn/product/85648300/55271867075",
+  "image_url": "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvpk90xn785h6d",
   "affiliate_url": "https://s.shopee.vn/50bcayL7ou"
  },
  {
@@ -328,6 +334,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 120000,
   "shopee_url": "https://shopee.vn/product/1447594989/57618555288",
+  "image_url": "https://down-vn.img.susercontent.com/file/vn-11134258-81ztc-mwzfyvtvu6m9a0",
   "affiliate_url": "https://s.shopee.vn/5Av2nHKUTx"
  },
  {
@@ -342,6 +349,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 58414,
   "shopee_url": "https://shopee.vn/product/85648300/54115662004",
+  "image_url": "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvh7iv2kj8xu9b",
   "affiliate_url": "https://s.shopee.vn/4fymCMMOUs"
  },
  {
@@ -356,6 +364,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 57260,
   "shopee_url": "https://shopee.vn/product/1506165569/53921583711",
+  "image_url": "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvhq0tx2ytj5f1",
   "affiliate_url": "https://s.shopee.vn/4qICOfLI9v"
  },
  {
@@ -370,6 +379,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 48633,
   "shopee_url": "https://shopee.vn/product/1404000217/46568834405",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/8AYeN1PTwR"
  },
  {
@@ -384,6 +394,7 @@ var PRODUCTS = [
   "commission": 18.0,
   "commission_est": 81057,
   "shopee_url": "https://shopee.vn/product/496552804/43570282881",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/907IMYMJFc"
  },
  {
@@ -398,6 +409,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 58240,
   "shopee_url": "https://shopee.vn/product/89827530/53421819642",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/9ARBYrLfuf"
  },
  {
@@ -412,6 +424,7 @@ var PRODUCTS = [
   "commission": 18.0,
   "commission_est": 56167,
   "shopee_url": "https://shopee.vn/product/496552804/28771347680",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/8fUuxwNZva"
  },
  {
@@ -426,6 +439,7 @@ var PRODUCTS = [
   "commission": 20.0,
   "commission_est": 10030,
   "shopee_url": "https://shopee.vn/product/253180755/19526751962",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/8poLAFMwad"
  },
  {
@@ -440,6 +454,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 91067,
   "shopee_url": "https://shopee.vn/product/496552804/53051918558",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/4LLvo345zj"
  },
  {
@@ -454,6 +469,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 44660,
   "shopee_url": "https://shopee.vn/product/1506165569/45421781813",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/3VmooW7Gga"
  },
  {
@@ -468,6 +484,7 @@ var PRODUCTS = [
   "commission": 17.5,
   "commission_est": 44275,
   "shopee_url": "https://shopee.vn/product/317428602/29665576601",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/3LTOcD7u1Z"
  },
  {
@@ -482,6 +499,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 112160,
   "shopee_url": "https://shopee.vn/product/1409988503/28969164498",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/3qPfD8600g"
  },
  {
@@ -496,6 +514,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 64480,
   "shopee_url": "https://shopee.vn/product/391305141/43986628677",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/3g6F0p6dLf"
  },
  {
@@ -510,6 +529,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 93500,
   "shopee_url": "https://shopee.vn/product/18183995/29937031438",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/1Cwe99IQw"
  },
  {
@@ -524,6 +544,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 52952,
   "shopee_url": "https://shopee.vn/product/85648300/28795547730",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/BWMqS985z"
  },
  {
@@ -538,6 +559,7 @@ var PRODUCTS = [
   "commission": 18.0,
   "commission_est": 12181,
   "shopee_url": "https://shopee.vn/product/253180755/19526751897",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/115Tpz5xPA"
  },
  {
@@ -552,6 +574,7 @@ var PRODUCTS = [
   "commission": 18.0,
   "commission_est": 6840,
   "shopee_url": "https://shopee.vn/product/284175510/56619322292",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/1BOu2l5K4D"
  },
  {
@@ -566,6 +589,7 @@ var PRODUCTS = [
   "commission": 17.0,
   "commission_est": 30430,
   "shopee_url": "https://shopee.vn/product/1051220940/43137276384",
+  "image_url": "",
   "affiliate_url": "https://s.shopee.vn/gSdRN7E58"
  },
  {
@@ -580,6 +604,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 5460,
   "shopee_url": "https://shopee.vn/product/1406524764/52818006422",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -594,6 +619,7 @@ var PRODUCTS = [
   "commission": 15.5,
   "commission_est": 5265,
   "shopee_url": "https://shopee.vn/product/10815808/26209123624",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -608,6 +634,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 92812,
   "shopee_url": "https://shopee.vn/product/1659025405/55106961267",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -622,6 +649,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 42243,
   "shopee_url": "https://shopee.vn/product/911169404/48069432128",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -636,6 +664,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 31500,
   "shopee_url": "https://shopee.vn/product/1406524764/27317916530",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -650,6 +679,7 @@ var PRODUCTS = [
   "commission": 18.0,
   "commission_est": 49074,
   "shopee_url": "https://shopee.vn/product/1157978127/28957629433",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -664,6 +694,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 14240,
   "shopee_url": "https://shopee.vn/product/729014007/53171891726",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -678,6 +709,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 4342,
   "shopee_url": "https://shopee.vn/product/9762338/46067696334",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -692,6 +724,7 @@ var PRODUCTS = [
   "commission": 17.0,
   "commission_est": 75803,
   "shopee_url": "https://shopee.vn/product/130944511/53571566615",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -706,6 +739,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 20625,
   "shopee_url": "https://shopee.vn/product/1474071295/46471811726",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -720,6 +754,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 59553,
   "shopee_url": "https://shopee.vn/product/740854141/54672604084",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -734,6 +769,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 38700,
   "shopee_url": "https://shopee.vn/product/899151170/56967854827",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -748,6 +784,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 41064,
   "shopee_url": "https://shopee.vn/product/1404000217/41685251266",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -762,6 +799,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 61893,
   "shopee_url": "https://shopee.vn/product/740854141/47822603811",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -776,6 +814,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 19026,
   "shopee_url": "https://shopee.vn/product/200296438/46313486720",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -790,6 +829,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 63268,
   "shopee_url": "https://shopee.vn/product/740854141/57022556433",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -804,6 +844,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 49301,
   "shopee_url": "https://shopee.vn/product/85648300/48465929471",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -818,6 +859,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 79000,
   "shopee_url": "https://shopee.vn/product/18183995/388704509",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -832,6 +874,7 @@ var PRODUCTS = [
   "commission": 14.5,
   "commission_est": 17255,
   "shopee_url": "https://shopee.vn/product/438905996/20595709832",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -846,6 +889,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 14955,
   "shopee_url": "https://shopee.vn/product/200296438/54753191305",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -860,6 +904,7 @@ var PRODUCTS = [
   "commission": 18.0,
   "commission_est": 97299,
   "shopee_url": "https://shopee.vn/product/80262395/50871689241",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -874,6 +919,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 16000,
   "shopee_url": "https://shopee.vn/product/1209488033/26192645117",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -888,6 +934,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 25875,
   "shopee_url": "https://shopee.vn/product/1801214924/46421082408",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -902,6 +949,7 @@ var PRODUCTS = [
   "commission": 14.5,
   "commission_est": 15225,
   "shopee_url": "https://shopee.vn/product/438905996/45671827699",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -916,6 +964,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 48750,
   "shopee_url": "https://shopee.vn/product/692123301/47622650420",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -930,6 +979,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 89951,
   "shopee_url": "https://shopee.vn/product/1908715934/54971745911",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -944,6 +994,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 27860,
   "shopee_url": "https://shopee.vn/product/1613824387/43015287627",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -958,6 +1009,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 52500,
   "shopee_url": "https://shopee.vn/product/1929978322/49269105302",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -972,6 +1024,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 69450,
   "shopee_url": "https://shopee.vn/product/1100779295/53371319857",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -986,6 +1039,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 22240,
   "shopee_url": "https://shopee.vn/product/411064394/41934850686",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1000,6 +1054,7 @@ var PRODUCTS = [
   "commission": 12.0,
   "commission_est": 68640,
   "shopee_url": "https://shopee.vn/product/171811563/50419751145",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1014,6 +1069,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 3529,
   "shopee_url": "https://shopee.vn/product/284175510/57119962288",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1028,6 +1084,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 53200,
   "shopee_url": "https://shopee.vn/product/1128348715/51118765758",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1042,6 +1099,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 67060,
   "shopee_url": "https://shopee.vn/product/740854141/48172631750",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1056,6 +1114,7 @@ var PRODUCTS = [
   "commission": 17.0,
   "commission_est": 88910,
   "shopee_url": "https://shopee.vn/product/1014564969/28217078705",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1070,6 +1129,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 64400,
   "shopee_url": "https://shopee.vn/product/800958999/47815056739",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1084,6 +1144,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 44900,
   "shopee_url": "https://shopee.vn/product/483682163/52915760648",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1098,6 +1159,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 2327,
   "shopee_url": "https://shopee.vn/product/594123758/45221165533",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1112,6 +1174,7 @@ var PRODUCTS = [
   "commission": 17.0,
   "commission_est": 54230,
   "shopee_url": "https://shopee.vn/product/1904136541/55768433284",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1126,6 +1189,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 56000,
   "shopee_url": "https://shopee.vn/product/1647761016/47370073660",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1140,6 +1204,7 @@ var PRODUCTS = [
   "commission": 17.5,
   "commission_est": 131250,
   "shopee_url": "https://shopee.vn/product/86016528/20029500282",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1154,6 +1219,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 29160,
   "shopee_url": "https://shopee.vn/product/975865932/29270523938",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1168,6 +1234,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 79000,
   "shopee_url": "https://shopee.vn/product/18183995/24379423147",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1182,6 +1249,7 @@ var PRODUCTS = [
   "commission": 11.5,
   "commission_est": 7130,
   "shopee_url": "https://shopee.vn/product/173513432/27321714473",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1196,6 +1264,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 29700,
   "shopee_url": "https://shopee.vn/product/290371195/40274462234",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1210,6 +1279,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 55335,
   "shopee_url": "https://shopee.vn/product/962739397/46169783346",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1224,6 +1294,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 11875,
   "shopee_url": "https://shopee.vn/product/438905996/28022591398",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1238,6 +1309,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 47460,
   "shopee_url": "https://shopee.vn/product/1427094597/51022005191",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1252,6 +1324,7 @@ var PRODUCTS = [
   "commission": 10.5,
   "commission_est": 13440,
   "shopee_url": "https://shopee.vn/product/1591875146/41425430505",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1266,6 +1339,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 22388,
   "shopee_url": "https://shopee.vn/product/1802805694/50169910407",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1280,6 +1354,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 9375,
   "shopee_url": "https://shopee.vn/product/1263628372/27354749956",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1294,6 +1369,7 @@ var PRODUCTS = [
   "commission": 14.0,
   "commission_est": 35700,
   "shopee_url": "https://shopee.vn/product/29847409/7406582772",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1308,6 +1384,7 @@ var PRODUCTS = [
   "commission": 10.5,
   "commission_est": 13440,
   "shopee_url": "https://shopee.vn/product/1540860246/29392631010",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1322,6 +1399,7 @@ var PRODUCTS = [
   "commission": 10.5,
   "commission_est": 12495,
   "shopee_url": "https://shopee.vn/product/1016604648/44521920680",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1336,6 +1414,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 60500,
   "shopee_url": "https://shopee.vn/product/18183995/43957125907",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1350,6 +1429,7 @@ var PRODUCTS = [
   "commission": 17.0,
   "commission_est": 84830,
   "shopee_url": "https://shopee.vn/product/1476604027/52269233215",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1364,6 +1444,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 4875,
   "shopee_url": "https://shopee.vn/product/1016824956/24438391041",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1378,6 +1459,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 30625,
   "shopee_url": "https://shopee.vn/product/1022028052/21481162151",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1392,6 +1474,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 18070,
   "shopee_url": "https://shopee.vn/product/110472489/47869181907",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1406,6 +1489,7 @@ var PRODUCTS = [
   "commission": 16.0,
   "commission_est": 44688,
   "shopee_url": "https://shopee.vn/product/50709171/27063638882",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1420,6 +1504,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 17750,
   "shopee_url": "https://shopee.vn/product/173513432/51221726700",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1434,6 +1519,7 @@ var PRODUCTS = [
   "commission": 11.0,
   "commission_est": 51700,
   "shopee_url": "https://shopee.vn/product/444119776/45821606323",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1448,6 +1534,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 64350,
   "shopee_url": "https://shopee.vn/product/1726973736/46371157999",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1462,6 +1549,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 25875,
   "shopee_url": "https://shopee.vn/product/1801214924/41586493306",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1476,6 +1564,7 @@ var PRODUCTS = [
   "commission": 11.5,
   "commission_est": 7935,
   "shopee_url": "https://shopee.vn/product/51291988/29670507146",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1490,6 +1579,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 12375,
   "shopee_url": "https://shopee.vn/product/579062387/13549356463",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1504,6 +1594,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 42315,
   "shopee_url": "https://shopee.vn/product/884959073/56422195054",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1518,6 +1609,7 @@ var PRODUCTS = [
   "commission": 17.0,
   "commission_est": 96738,
   "shopee_url": "https://shopee.vn/product/24710134/52318629181",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1532,6 +1624,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 30550,
   "shopee_url": "https://shopee.vn/product/504431794/51322759653",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1546,6 +1639,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 8650,
   "shopee_url": "https://shopee.vn/product/80141688/24206628034",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1560,6 +1654,7 @@ var PRODUCTS = [
   "commission": 13.0,
   "commission_est": 96200,
   "shopee_url": "https://shopee.vn/product/1004330484/44373543398",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1574,6 +1669,7 @@ var PRODUCTS = [
   "commission": 15.0,
   "commission_est": 49950,
   "shopee_url": "https://shopee.vn/product/289646907/55752268900",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1588,6 +1684,7 @@ var PRODUCTS = [
   "commission": 12.5,
   "commission_est": 45338,
   "shopee_url": "https://shopee.vn/product/466707352/23158688974",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1602,6 +1699,7 @@ var PRODUCTS = [
   "commission": 11.0,
   "commission_est": 22000,
   "shopee_url": "https://shopee.vn/product/1231209780/57252252655",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1616,6 +1714,7 @@ var PRODUCTS = [
   "commission": 10.5,
   "commission_est": 10817,
   "shopee_url": "https://shopee.vn/product/1619780527/40972320028",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1630,6 +1729,7 @@ var PRODUCTS = [
   "commission": 11.5,
   "commission_est": 32430,
   "shopee_url": "https://shopee.vn/product/173513432/14415718584",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1644,6 +1744,7 @@ var PRODUCTS = [
   "commission": 10.5,
   "commission_est": 149688,
   "shopee_url": "https://shopee.vn/product/953210225/23758482141",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1658,6 +1759,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 29600,
   "shopee_url": "https://shopee.vn/product/1937972705/48571173920",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1672,6 +1774,7 @@ var PRODUCTS = [
   "commission": 10.5,
   "commission_est": 31500,
   "shopee_url": "https://shopee.vn/product/43978717/51054775486",
+  "image_url": "",
   "affiliate_url": ""
  },
  {
@@ -1686,6 +1789,7 @@ var PRODUCTS = [
   "commission": 10.0,
   "commission_est": 41700,
   "shopee_url": "https://shopee.vn/product/80141688/24059241618",
+  "image_url": "",
   "affiliate_url": ""
  }
 ];
@@ -1735,10 +1839,10 @@ function cardHtml(p){
   if (p.commission >= 17.5) badges += '<span class="badge hh">Hoa hồng cao</span>';
   var season = p.relevance !== "Cao" ? '<span class="season">Theo mùa Tết</span>' : "";
   return '<article class="card">'
-    + '<div class="thumb" style="background:' + c.g + '" role="img" aria-label="Minh họa danh mục ' + esc(p.category) + '">'
+    + '<div class="thumb" style="background:' + c.g + '">'
+    +   (p.image_url ? '<img class="pimg" src="' + esc(p.image_url) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.remove()">' : '')
     +   '<div class="badges">' + badges + '</div>'
-    +   ICONS[c.icon]
-    +   '<span class="tcat">' + esc(p.category) + '</span>'
+    +   (p.image_url ? '' : ICONS[c.icon] + '<span class="tcat">' + esc(p.category) + '</span>')
     +   '<span class="trank">#' + p.rank + ' / 100</span>'
     + '</div>'
     + '<div class="body">'
